@@ -1,0 +1,6 @@
+{
+  "name": "SRT → ASS Blockschrift-Generator",
+  "description": "Erstellt wortgenau hervorgehobene ASS-Untertitel im Anton-Blockschrift-Stil inklusive Anton-Regular.ttf und passendem FFmpeg-Befehl direkt im Browser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
